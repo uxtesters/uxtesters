@@ -78,12 +78,8 @@ building, testing, and improving real-world projects.
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" /></a>
 
 <p align="center">
-  <a href="assets/Video/VID.mp4">▶ Open VID.mp4</a>
-</p>
-
-<p align="center">
   <img
-    src="assets/Dreamcore.mp4"
+    src="assets/Video/VID.gif"
     alt="Animated pixel room"
     width="100%"
   />
