@@ -32,7 +32,7 @@ building, testing, and improving real-world projects.
 ## GitHub Analytics
 
 <p align="center">
-  <a href="#-">
+  <a href="t">
     <img
       src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900"
       alt="GitHub contribution streak"
@@ -42,7 +42,7 @@ building, testing, and improving real-world projects.
 </p>
 
 <p align="center">
-  <a href="#-">
+  <a href="t">
     <img
       src="assets/GRID_SNAKE.svg"
       alt="GitHub Contribution Snake"
@@ -52,7 +52,7 @@ building, testing, and improving real-world projects.
 </p>
 
 <p align="center">
-  <a href="#-">
+  <a href="t">
     <img
       src="https://readme-typing-svg.demolab.com?font=Jersey+10&weight=400&size=28&pause=500&color=1EAD03&center=true&vCenter=true&width=650&height=50&lines=CODE+%E2%86%92+DEBUG+%E2%86%92+ERROR+%E2%86%92+PANIC+%E2%86%92+FIXED+%E2%86%92+SLEEP"
       alt="CODE → DEBUG → ERROR → PANIC → FIXED → SLEEP"
@@ -85,7 +85,7 @@ building, testing, and improving real-world projects.
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" /></a>
 
 <p align="center">
-  <a href="#-">
+  <a href="t">
     <img
       src="assets/Video/VID.gif"
       alt="Animated pixel room"
