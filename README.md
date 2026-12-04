@@ -8,7 +8,7 @@
       </p>
     </td>
     <td width="100%" align="right" valign="middle">
-      <img src="assets/3BBS.gif" alt="3BBS animation" width="280" />
+      <img src="assets/2GU.gif" alt="animation" width="280" />
     </td>
   </tr>
 </table>
