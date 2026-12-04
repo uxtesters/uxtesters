@@ -32,7 +32,7 @@ building, testing, and improving real-world projects.
 ## GitHub Analytics
 
 <p align="center">
-  <a href="t">
+  <a href="#-">
     <img
       src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900"
       alt="GitHub contribution streak"
@@ -42,7 +42,7 @@ building, testing, and improving real-world projects.
 </p>
 
 <p align="center">
-  <a href="t">
+  <a href="#-">
     <img
       src="assets/GRID_SNAKE.svg"
       alt="GitHub Contribution Snake"
@@ -52,7 +52,7 @@ building, testing, and improving real-world projects.
 </p>
 
 <p align="center">
-  <a href="t">
+  <a href="#-">
     <img
       src="https://readme-typing-svg.demolab.com?font=Jersey+10&weight=400&size=28&pause=500&color=1EAD03&center=true&vCenter=true&width=650&height=50&lines=CODE+%E2%86%92+DEBUG+%E2%86%92+ERROR+%E2%86%92+PANIC+%E2%86%92+FIXED+%E2%86%92+SLEEP"
       alt="CODE → DEBUG → ERROR → PANIC → FIXED → SLEEP"
@@ -78,6 +78,7 @@ building, testing, and improving real-world projects.
 <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white" alt="Arduino" /></a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/uxtesters" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" /></a>
 <a href="https://www.microsoft.com/en-us/windows/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white" alt="Windows" /></a>
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" /></a>
@@ -85,7 +86,7 @@ building, testing, and improving real-world projects.
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" /></a>
 
 <p align="center">
-  <a href="t">
+  <a href="#-">
     <img
       src="assets/Video/VID.gif"
       alt="Animated pixel room"
