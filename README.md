@@ -83,8 +83,12 @@ building, testing, and improving real-world projects.
 
 <p align="center">
   <img
-    src="assets/VID.mp4
+    src="assets/Dreamcore.mp4"
     alt="Animated pixel room"
     width="100%"
   />
 </p>
+
+<a href="https://github.com/uxtesters" target="_blank" rel="noreferrer">
+  <img align="right" src="https://img.icons8.com/material-outlined/24/ffffff/github.png" alt="GitHub Icon" />
+</a>
