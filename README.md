@@ -17,11 +17,13 @@ with AI models locally.
 My goal is to strengthen my programming skills, improve my
 problem-solving abilities, and gain practical experience by
 building, testing, and improving real-world projects.
-      </p>
-    </td>
-    <td width="30%" align="right" valign="middle">
-      <img src="assets/2GU.gif" alt="Pixel animation" width="280" />
-    </td>
+
+</p>
+</td>
+<td width="30%" align="right" valign="middle">
+<img src="assets/2GU.gif" alt="Pixel animation" width="280" />
+</td>
+
   </tr>
 </table>
 
@@ -51,6 +53,7 @@ building, testing, and improving real-world projects.
 </p>
 
 ## Tech I'm Passionate About
+
 <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" /></a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" /></a>
@@ -74,6 +77,14 @@ building, testing, and improving real-world projects.
 <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" alt="PowerShell" /></a>
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" /></a>
 
-## Connect With Me
+<p align="center">
+  <a href="assets/Video/VID.mp4">▶ Open VID.mp4</a>
+</p>
 
-You can DM me through [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/uxtesters) or [![Discord](https://img.shields.io/badge/Discord-mrpsgrains-5865F2?logo=discord&logoColor=white)](https://discord.com/users/978758601604755467).
+<p align="center">
+  <img
+    src="assets/VID.mp4
+    alt="Animated pixel room"
+    width="100%"
+  />
+</p>
