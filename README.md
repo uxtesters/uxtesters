@@ -19,10 +19,6 @@ I'm a Computer Science Student. I'm currently exploring AI/ML engineering, data 
   </a>
 </p>
 
-## Connect With Me ^v^
-
-You can DM me through [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/uxtesters) or [![Discord](https://img.shields.io/badge/Discord-mrpsgrains-5865F2?logo=discord&logoColor=white)](https://discord.com/users/978758601604755467).
-
 ## Tech I'm Passionate About
 
 | Category               | Stack                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -48,3 +44,7 @@ You can DM me through [![GitHub](https://img.shields.io/badge/GitHub-Profile-181
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uxtesters&layout=donut-vertical&theme=dark&hide_border=true" height="180" />
 </p>
+
+## Connect With Me ^v^
+
+You can DM me through [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github&logoColor=white)](https://github.com/uxtesters) or [![Discord](https://img.shields.io/badge/Discord-mrpsgrains-5865F2?logo=discord&logoColor=white)](https://discord.com/users/978758601604755467).
