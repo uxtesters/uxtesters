@@ -41,8 +41,6 @@ building, testing, and improving real-world projects.
   </a>
 </p>
 
-
-
 <p align="center">
   <a href="#-">
     <img
