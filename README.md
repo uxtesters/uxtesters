@@ -16,7 +16,7 @@ with AI models locally.
 
 My goal is to strengthen my programming skills, improve my
 problem-solving abilities, and gain practical experience by
-building, testing, and improving real-world projects.
+other people for collaborations!
 
 </p>
 </td>
