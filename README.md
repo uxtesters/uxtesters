@@ -32,14 +32,16 @@ building, testing, and improving real-world projects.
 ## GitHub Analytics
 
 <p align="center">
-  <a href="#-">
+  <a href="https://github.com/uxtesters">
     <img
-      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900"
+      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900&cache_buster=1"
       alt="GitHub contribution streak"
       width="100%"
     />
   </a>
 </p>
+
+
 
 <p align="center">
   <a href="#-">
