@@ -34,9 +34,19 @@ other people for collaborations!
 <p align="center">
   <a href="https://github.com/uxtesters">
     <img
-      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900&cache_buster=1"
+      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900&cache_buster=2"
       alt="GitHub contribution streak"
       width="100%"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#-">
+    <img
+      src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=uxtesters&layout=compact&bg_color=94,000000,ff0000&title_color=FF6666&text_color=FFFFFF&border_color=FF0000"
+      alt="Top Langs"
+      width="50%"
     />
   </a>
 </p>
@@ -84,6 +94,11 @@ other people for collaborations!
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" /></a>
 <a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" alt="PowerShell" /></a>
 <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" /></a>
+<a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
+<a href="https://openai.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI" /></a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /></a>
+<a href="https://www.raspberrypi.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></a>
+<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" /></a>
 
 <p align="center">
   <a href="#-">
