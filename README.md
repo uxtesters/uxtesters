@@ -1,5 +1,15 @@
 # Hey, I'm Grain!
 
+<p align="center">
+  <a href="#-">
+    <img
+      src="assets/Video/Aes.gif"
+      alt="ART"
+      width="100%"
+    />
+  </a>
+</p>
+
 <table width="100%">
   <tr>
     <td width="70%" valign="middle">
@@ -28,6 +38,40 @@ other people for collaborations!
 
   </tr>
 </table>
+
+<div align="center">
+
+  <div style="
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 10px 10px 0 0;
+    position: relative;
+    background: #6246ea;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  ">
+
+<div style="
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  align-items: stretch;
+">
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://web-assets.nousresearch.com/portal/e0044bb047152ec37086a2c463527333c89d0cde/assets/hermes-portal-v2/landing/one-account-everywhere.webp" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://web-assets.nousresearch.com/portal/e0044bb047152ec37086a2c463527333c89d0cde/assets/hermes-portal-v2/landing/dither-edits-93.webp" width="100%" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+</div>
 
 ## GitHub Analytics
 
