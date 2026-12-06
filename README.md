@@ -115,23 +115,9 @@ other people for collaborations!
 <a href="https://www.raspberrypi.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></a>
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" /></a>
 
-<p align="center">
-<<<<<<< HEAD
-  <a href="#-">
-    <img
-      src="assets/Video/VID.gif"
-      alt="Animated pixel room"
-      width="100%"
-    />
-  </a>
-=======
-  <img
-    src="assets/Video/VID.gif"
-    alt="Animated pixel room"
-    width="100%"
-  />
->>>>>>> b4a8ab4 (UPDATED PROFILE)
-</p>
+<div align="center">
+  <img src="./assets/Video/VID.gif" alt="Animated pixel room" width="100%" />
+</div>
 
 <a href="https://github.com/uxtesters" target="_blank" rel="noreferrer">
   <img align="right" src="https://img.icons8.com/material-outlined/24/ffffff/github.png" alt="GitHub Icon" />
