@@ -114,6 +114,8 @@ other people for collaborations!
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /></a>
 <a href="https://www.raspberrypi.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" /></a>
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" /></a>
+<a href="https://www.langchain.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" /></a>
+<a href="https://www.litellm.ai/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LiteLLM-000000?style=flat&logo=litellm&logoColor=white" alt="LiteLLM" /></a>
 
 <div align="center">
   <img src="./assets/Video/VID.gif" alt="Animated pixel room" width="100%" />
