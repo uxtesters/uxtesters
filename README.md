@@ -10,9 +10,8 @@ I'm especially interested in local LLMs, Python automation,
 bot development, and LoRa technology.
 
 I enjoy exploring new tools, learning how different technologies
-work, and building projects that help me apply what I learn.
-I'm also interested in Linux, networking, and experimenting
-with AI models locally.
+work, and building projects that help me apply what I learn
+by experimenting with AI models locally. And other types bases.
 
 My goal is to strengthen my programming skills, improve my
 problem-solving abilities, and gain practical experience by
