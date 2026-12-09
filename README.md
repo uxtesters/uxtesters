@@ -117,6 +117,7 @@ and gain practical experience by building meaningful projects, by collaborating 
 <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" /></a>
 
 <div align="center">
+  <a href="#-">
   <img src="./assets/Video/VID.gif" alt="Animated pixel room" width="100%" />
 </div>
 
