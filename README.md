@@ -8,12 +8,12 @@ I'm a Computer Science student interested in
 AI/ML Engineering, Open-Source Project, Data Engineering, and Software Development.
 
 I'm particularly interested in local LLMs, Python automation, bot development,
-and LoRa technology. I also explore ways to use and train AI models to improve productivity
+and LoRa technology. To used and train AI models to improve productivity
 and understand different AI approaches, architectures, and technologies.
 
-I enjoy exploring new tools, understanding how different technologies work,
-and building projects that allow me to apply what I've learned through hands-on experimentation,
-particularly with locally running AI models and other emerging technologies.
+I enjoy exploring new tools, understanding how different technologies
+that I've learned through hands-on experimentation, particularly with locally running AI models
+and other emerging technologies.
 
 My goal is to strengthen my programming skills, improve my problem-solving abilities,
 and gain practical experience by building meaningful projects, by collaborating Dev community. ^^
