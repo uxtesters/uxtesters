@@ -16,8 +16,7 @@ and building projects that allow me to apply what I've learned through hands-on 
 particularly with locally running AI models and other emerging technologies.
 
 My goal is to strengthen my programming skills, improve my problem-solving abilities,
-and gain practical experience by building meaningful projects,
-collaborating with other developers, and contributing to the developer community.
+and gain practical experience by building meaningful projects, by collaborating Dev community. ^^
 
 </p>
 </td>
