@@ -4,18 +4,20 @@
   <tr>
     <td width="70%" valign="middle">
       <p align="left">
-I'm a Computer Science student interested in AI/ML engineering,
-data engineering, cybersecurity, and software development.
-I'm especially interested in local LLMs, Python automation,
-bot development, and LoRa technology.
+I'm a Computer Science student interested in 
+AI/ML Engineering, Open-Source Project, Data Engineering, and Software Development.
 
-I enjoy exploring new tools, learning how different technologies
-work, and building projects that help me apply what I learn
-by experimenting with AI models locally. And other types bases.
+I'm particularly interested in local LLMs, Python automation, bot development,
+and LoRa technology. I also explore ways to use and train AI models to improve productivity
+and understand different AI approaches, architectures, and technologies.
 
-My goal is to strengthen my programming skills, improve my
-problem-solving abilities, and gain practical experience by
-other people for collaborations!
+I enjoy exploring new tools, understanding how different technologies work,
+and building projects that allow me to apply what I've learned through hands-on experimentation,
+particularly with locally running AI models and other emerging technologies.
+
+My goal is to strengthen my programming skills, improve my problem-solving abilities,
+and gain practical experience by building meaningful projects,
+collaborating with other developers, and contributing to the developer community.
 
 </p>
 </td>
