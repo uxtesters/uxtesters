@@ -49,7 +49,7 @@ and gain practical experience by building meaningful projects, by collaborating 
 <p align="center">
   <a href="https://github.com/uxtesters">
     <img
-      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900&v=1796995756"
+      src="https://streak-stats.demolab.com/?user=uxtesters&theme=dark&background=0,000000,550000,FF0000&stroke=FF0000&ring=FF3333&fire=FF0000&currStreakLabel=FF6666&sideLabels=FF6666&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=BBBBBB&card_width=900&v=1797066516"
       alt="GitHub contribution streak"
       width="100%"
     />
@@ -59,7 +59,7 @@ and gain practical experience by building meaningful projects, by collaborating 
 <p align="center">
   <a href="https://github.com/uxtesters">
     <img
-      src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=uxtesters&layout=compact&bg_color=94,000000,ff0000&title_color=FF6666&text_color=FFFFFF&border_color=FF0000&cache_seconds=1800&v=1796995756"
+      src="https://beautiful-github-homepage.vercel.app/api/top-langs/?username=uxtesters&layout=compact&bg_color=94,000000,ff0000&title_color=FF6666&text_color=FFFFFF&border_color=FF0000&cache_seconds=1800&v=1797066516"
       alt="Top Langs"
       width="50%"
     />
