@@ -1,30 +1,25 @@
 # Hey, I'm Grain!
 
-<table width="100%">
+ <table width="100%">
   <tr>
     <td width="70%" valign="middle">
       <p align="left">
-I'm a Computer Science student interested in 
-AI/ML Engineering, Cybersecurity, Open-Source Project, Data Engineering, and Software Development.
-
-I'm particularly interested in local LLMs, Python automation, bot development,
-and LoRa technology. To used and train AI models to improve productivity
-and understand different AI approaches, architectures, and technologies.
-
-I enjoy exploring new tools, understanding how different technologies
-that I've learned through hands-on experimentation, particularly with locally running AI models
-and other emerging technologies.
-
-My goal is to strengthen my programming skills, improve my problem-solving abilities,
-and gain practical experience by building meaningful projects, by collaborating Dev community. ^^
-
-</p>
-</td>
-<td width="30%" align="right" valign="middle">
-<a href="#-">
-  <img src="assets/2GU.gif" alt="Pixel animation" width="280" />
-</a>
-</td>
+        I'm a <span style="color:#7DD3FC">𝑪𝒐𝒎𝒑𝒖𝒕𝒆𝒓 𝑺𝒄𝒊𝒆𝒏𝒄𝒆 𝑺𝒕𝒖𝒅𝒆𝒏𝒕</span> interested in <span style="color:#A78BFA">𝗔𝗜/𝗠𝗟 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴</span>, <span style="color:#F472B6">𝗖𝘆𝗯𝗲𝗿𝘀𝗲𝗰𝘂𝗿𝗶𝘁𝘆</span>, <span style="color:#34D399">𝗢𝗽𝗲𝗻-𝗦𝗼𝘂𝗿𝗰𝗲 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀</span>, <span style="color:#FBBF24">𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴</span>, and <span style="color:#60A5FA">𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁</span>.
+        <br><br>
+        I'm particularly interested in <span style="color:#A78BFA">𝙡𝙤𝙘𝙖𝙡 𝙇𝙇𝙈𝙨</span>, <span style="color:#34D399">𝙋𝙮𝙩𝙝𝙤𝙣 𝙖𝙪𝙩𝙤𝙢𝙖𝙩𝙞𝙤𝙣</span>, <span style="color:#F472B6">𝙗𝙤𝙩 𝙙𝙚𝙫𝙚𝙡𝙤𝙥𝙢𝙚𝙣𝙩</span>, and <span style="color:#60A5FA">𝙇𝙤𝙍𝙖 𝙩𝙚𝙘𝙝𝙣𝙤𝙡𝙤𝙜𝙮</span>.
+        <br><br>
+        I enjoy exploring how AI models can be used and trained to improve productivity while understanding different <i>AI approaches, architectures, and technologies.</i>
+        <br><br>
+        I enjoy exploring new tools and learning how different technologies work through <b>hands-on experimentation</b>, particularly with <i>locally running AI models</i> and other emerging technologies.
+        <br><br>
+        My goal is to <b>strengthen my programming skills, improve my problem-solving abilities, and gain practical experience</b> by building meaningful projects and collaborating with the <i>developer community.</i>
+      </p>
+    </td>
+    <td width="30%" align="right" valign="middle">
+      <img src="assets/2GU.gif" alt="Pixel animation" width="280" />
+    </td>
+  </tr>
+</table>
 
   </tr>
 </table>
