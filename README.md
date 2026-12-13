@@ -1,6 +1,6 @@
 # Hey, I'm Grain!
 
- <table width="100%">
+<table width="100%">
   <tr>
     <td width="70%" valign="middle">
       <p align="left">
