@@ -5,7 +5,7 @@
     <td width="70%" valign="middle">
       <p align="left">
 I'm a Computer Science student interested in 
-AI/ML Engineering, Open-Source Project, Data Engineering, and Software Development.
+AI/ML Engineering, Cybersecurity, Open-Source Project, Data Engineering, and Software Development.
 
 I'm particularly interested in local LLMs, Python automation, bot development,
 and LoRa technology. To used and train AI models to improve productivity
